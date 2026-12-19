@@ -693,12 +693,6 @@ section("07 / GET IN TOUCH", "Let's connect")
 st.markdown(
     """
     <div class="panel">
-        <div class="eyebrow">OPEN TO PROFESSIONAL OPPORTUNITIES</div>
-        <h2 style="margin:0.45rem 0;">Have a role or project in mind?</h2>
-        <p>
-            I'm interested in entry-level opportunities where I can apply analytics,
-            problem-solving and data storytelling skills while continuing to learn and grow.
-        </p>
         <p>
             <b>Email:</b>
             <a href="mailto:abhi998677@gmail.com">abhi998677@gmail.com</a>
@@ -716,7 +710,6 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-
 
 # ---------------------------------------------------------
 # Resume download
