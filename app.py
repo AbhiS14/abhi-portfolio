@@ -416,7 +416,6 @@ with about_columns[1]:
             <hr>
             <p><b>Location</b><br>Bengaluru, India</p>
             <p><b>Education</b><br>BCA Analytics · Kristu Jayanti University</p>
-            <p><b>Open to</b><br>Entry-level Data Analyst / Analytics opportunities</p>
         </div>
         """,
         unsafe_allow_html=True,
