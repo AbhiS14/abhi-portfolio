@@ -721,6 +721,10 @@ if resume_path.is_file():
     with resume_path.open("rb") as resume_file:
         resume_bytes = resume_file.read()
 
+    st.write("")
+    st.write("")
+    st.write("")
+
     st.download_button(
         label="Download my resume ↓",
         data=resume_bytes,
@@ -732,7 +736,6 @@ else:
         "Resume PDF not found. Add Abhi_S_Resume.pdf to the same folder "
         "as app.py to enable the download button."
     )
-
 
 # ---------------------------------------------------------
 # Footer
